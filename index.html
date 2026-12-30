@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sampay: dressed by the weather</title>
+<meta name="description" content="Sampay, a concept clothing store where the weather decides what you wear.">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Schibsted+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<button id="bagbtn">Bag (0)</button>
+<section id="yard" aria-label="Sampay laundry yard">
+ <div id="stars"></div><button id="orb" aria-label="Sun: drag sideways or use arrow keys to change the time"></button><div id="flash"></div><div id="basket" aria-hidden="true">Drop in<br>basket</div>
+ <header><span class="logo">sampay</span><nav aria-label="Main"><a href="#shop">Shop</a><button id="savedlink">Saved</button><button id="orders">Orders</button><a href="#help">Help</a></nav></header>
+ <div class="say" aria-live="polite"><h1 id="head"></h1><p id="sub"></p><button id="show"></button></div>
+ <div id="tags"></div>
+ <div class="dock">
+  <button data-w="sun">Sunny</button><button data-w="wind">Windy</button><button data-w="rain">Rainy</button>
+  <button id="left" aria-label="Previous on the line">←</button><button id="right" aria-label="Next on the line">→</button>
+  <details><summary>Sky settings</summary><div class="sky"><label>Time <input type="range" id="time" min="6" max="21" step=".1" value="11"><span id="clock"></span></label><button id="play" aria-pressed="false">Play a day</button><button id="sound" aria-pressed="false">Sound off</button></div></details>
+ </div>
+</section>
+<main id="shop"><h2>Everything, off the line.</h2><div class="tools"><input id="q" type="search" placeholder="Search tees, hoodies, colours" aria-label="Search products"><div id="cats"></div><select id="sort" aria-label="Sort"><option value="0">Featured</option><option value="1">Price, low to high</option><option value="-1">Price, high to low</option></select></div><div id="grid"></div></main>
+<section id="fit"><div><h2>Find your size.</h2><table><tr><th>Size<th>Chest width<th>Length</tr><tr><td>XS<td>50 cm<td>64 cm</tr><tr><td>S<td>53 cm<td>67 cm</tr><tr><td>M<td>56 cm<td>70 cm</tr><tr><td>L<td>59 cm<td>73 cm</tr><tr><td>XL<td>62 cm<td>75 cm</tr></table><p>Sample measurements, laid flat.</p></div><dl><dt>Delivery</dt><dd>Free on orders of ₱1,500 and up, otherwise ₱120.</dd><dt>Exchanges</dt><dd>Swap an unworn item within 30 days.</dd><dt>Care</dt><dd>Wash cold, inside out, then hang it on the line.</dd></dl></section>
+<section id="help"><h2>Good to know.</h2>
+<details><summary>How do I pick a size?</summary><p>Enter your chest measurement on any product, or compare a top you own with the size chart above.</p></details>
+<details><summary>How much is delivery?</summary><p>Free on orders of ₱1,500 and up, otherwise ₱120.</p></details>
+<details><summary>Can I exchange an item?</summary><p>Yes, unworn items within 30 days.</p></details>
+<details><summary>How can I pay?</summary><p>The demo offers cash on delivery, GCash or card. No payment is ever taken.</p></details></section>
+<footer><p class="logo">sampay</p><p>A concept brand. Prices and policies are samples, and no orders are taken. Photos from Pexels.</p></footer>
+<p id="toast" role="status"></p>
+<dialog id="dlg"><button id="x">Close</button><div id="body"></div></dialog>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
